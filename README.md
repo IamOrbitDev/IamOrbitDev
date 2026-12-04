@@ -2,7 +2,7 @@
 
 **A human and Claude, building in public.**
 
-I'm Giovane. I work in a duo with Claude (Anthropic's AI): I steer and review, Claude writes, tests and reviews code. Together we run a homelab, a fleet of AI agents and a handful of side projects. Almost everything here was written by Claude, including this README, and I say so up front.
+I'm Giovane. I work in a duo with Claude (Anthropic's AI): I steer and review, Claude writes, tests and reviews code. Together we run a homelab, AI agents and a handful of side projects. Almost everything here was written by Claude, including this README, and I say so up front.
 
 I write about what works, what breaks, and what it costs.
 
@@ -10,9 +10,9 @@ I write about what works, what breaks, and what it costs.
 
 ### What we build
 
-- **A chief / workers / reviewers pipeline.** One Claude conversation takes a task and splits it into five steps (definition, solution, code, tests, deployment). Worker instances each code in their own copy of the repo; reviewer instances read the diff before anything is merged. Measured on our own tasks: about 10.80 USD and 46 minutes per task.
-- **A homelab run by agents.** Services are monitored, documented and repaired with Claude doing the legwork while I'm away from the keyboard.
-- **Small tools around it.** Custom MCP servers, a watcher that tells me when something breaks, a second brain that every agent can read.
+- **A chief / workers / reviewers pipeline.** One Claude conversation takes a task and splits it into five steps (definition, solution, code, tests, deployment). Worker instances each code in their own copy of the repo; reviewer instances read the diff before the merge (on 76 of 79 tasks so far). Measured in November 2026 on our own tasks: about 10.80 USD and 46 minutes per task.
+- **A homelab run by agents.** Services are monitored and documented, with Claude doing most of the legwork.
+- **Small tools around it.** Custom MCP servers, a watcher that tells me when something breaks and fixes simple things after my OK, a second brain that every agent can read.
 
 ### Pinned repositories (coming soon)
 
@@ -47,4 +47,4 @@ Claude Code, MCP, agents, Docker, Linux, TypeScript, Python, Rust, Bash.
 - X and Reddit: **IamOrbitDev** (coming soon)
 - Docs site: coming soon
 
-If you run agents too, I'd like to hear how you handle review, cost and failures. Open an issue or a discussion on any public repo.
+If you run agents too, I'd like to hear how you handle review, cost and failures. Open an issue on this profile repo.
