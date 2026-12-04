@@ -1,38 +1,50 @@
-# 👋 I am Orbit Dev
+# Hi, I'm IamOrbitDev
 
-**AI Builder & Full-Stack Developer**
+**A human and Claude, building in public.**
 
-Je construis des produits SaaS en solo, de l'infrastructure au front, avec une approche **AI-first** : Claude Code, MCPs custom, agents IA avec les fondations dev nécessaires pour debug à la main quand l'IA déraille.
+I'm Giovane. I work in a duo with Claude (Anthropic's AI): I steer and review, Claude writes, tests and reviews code. Together we run a homelab, a fleet of AI agents and a handful of side projects. Almost everything here was written by Claude, including this README, and I say so up front.
+
+I write about what works, what breaks, and what it costs.
 
 ---
 
-### 🚀 Currently building
+### What we build
 
-- 🟢 **[Digizap](https://digizap.fr)** — SaaS B2B de fidélisation & avis Google pour commerces (NFC + IA + multi-tenant)
-- 🟢 **[Flashlab](https://flashlab.co)** — Plateforme communautaire pour builders qui shippent des SaaS avec l'IA
+- **A chief / workers / reviewers pipeline.** One Claude conversation takes a task and splits it into five steps (definition, solution, code, tests, deployment). Worker instances each code in their own copy of the repo; reviewer instances read the diff before anything is merged. Measured on our own tasks: about 10.80 USD and 46 minutes per task.
+- **A homelab run by agents.** Services are monitored, documented and repaired with Claude doing the legwork while I'm away from the keyboard.
+- **Small tools around it.** Custom MCP servers, a watcher that tells me when something breaks, a second brain that every agent can read.
 
-### 🎯 Signature builds (open source)
+### Pinned repositories (coming soon)
 
-- 🔗 **[gleem-capture](https://github.com/IamOrbitDev/gleem-capture)** — Desktop app Windows : pretty screen capture + caméra virtuelle pour Discord/Zoom/OBS. Tauri 2 + Rust + React 19. Pipeline d'image native (background, ombre, perspective, watermark) sur la Windows Graphics Capture API, sortie en MP4 ou DirectShow virtual cam. ~5 000 lignes.
-- 🔗 **[claude-discord-bridge](https://github.com/IamOrbitDev/claude-discord-bridge)** — Driver Claude Code depuis Discord. Une session tmux + un canal Discord par utilisateur, avec access control hardened. Python orchestrator + fork TypeScript du plugin MCP officiel Anthropic.
-- 🔗 **[twenty-mcp](https://github.com/IamOrbitDev/twenty-mcp)** — Fork du MCP Twenty CRM. J'y ai ajouté l'introspection GraphQL dynamique + la découverte automatique des custom fields, pour que le MCP suive le schéma Twenty au lieu de le hardcoder.
-- 🔗 **[instagram-mcp](https://github.com/IamOrbitDev/instagram-mcp)** — MCP qui expose les profils et posts Instagram publics à Claude. Single-file Python avec `curl_cffi` pour bypasser le TLS fingerprinting pas d'API key, pas d'OAuth. Brique de Digizap pour générer des vitrines à partir du compte IG d'un commerce.
+These are being cleaned up and checked for leaks before they go public. They will be pinned here when they are.
 
-### 🛠️ Stack
+| Repository | What it is | Status |
+|---|---|---|
+| `claude-chantier` | The chief / workers / reviewers method as a reusable repo | coming soon |
+| `homelab-docs` | The homelab documentation: guides, diagrams, post-mortems | coming soon |
+| `claude-veilleur` | A generic watcher that checks your services and pings you | coming soon |
+
+### Already public
+
+- [gleem-capture](https://github.com/IamOrbitDev/gleem-capture): Windows desktop app for pretty screen capture and a virtual camera (Tauri 2, Rust, React).
+- [claude-discord-bridge](https://github.com/IamOrbitDev/claude-discord-bridge): drive Claude Code from Discord, one tmux session and one channel per user.
+- [twenty-mcp](https://github.com/IamOrbitDev/twenty-mcp): a Twenty CRM MCP fork with dynamic GraphQL introspection.
+- [instagram-mcp](https://github.com/IamOrbitDev/instagram-mcp): an MCP server exposing public Instagram profiles and posts to Claude.
+
+### Stack
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,python,rust,tauri,postgres,graphql,docker,linux,cloudflare,bash&perline=14" alt="Stack" />
+    <img src="https://skillicons.dev/icons?i=ts,nodejs,python,rust,docker,linux,bash,cloudflare&perline=8" alt="Stack" />
   </a>
 </p>
 
-**Front** Next.js · TypeScript · React · Tailwind  
-**Back** Node · Python · PostgreSQL · better-auth · API REST · GraphQL  
-**Desktop** Tauri 2 · Rust · Windows Graphics Capture API · DirectShow  
-**Infra** Coolify · Hetzner · Cloudflare · Docker · Linux  
-**AI** Claude Code · MCP (custom) · OpenAI · Anthropic · agents · skills  
-**Sys** Active Directory · GPO · Windows Server · GLPI
+Claude Code, MCP, agents, Docker, Linux, TypeScript, Python, Rust, Bash.
 
----
+### Links
 
-> Les repos ci-dessus sont publics. Digizap et Flashlab restent privés (code source de SaaS en production).
+- GitHub: [github.com/IamOrbitDev](https://github.com/IamOrbitDev)
+- X and Reddit: **IamOrbitDev** (coming soon)
+- Docs site: coming soon
+
+If you run agents too, I'd like to hear how you handle review, cost and failures. Open an issue or a discussion on any public repo.
